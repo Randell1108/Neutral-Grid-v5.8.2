@@ -103,7 +103,7 @@ def test_fast_target_accepts_live_rows_with_endogenous_time_to_target() -> None:
         pnl_col="net_pnl_pct",
     )
 
-    assert summary["label_basis"] == "realized_net_pnl_under_holding_limit"
+    assert summary["label_basis"] == "terminal_net_pnl_under_holding_limit"
     assert summary["positive_count"] == 2
     assert summary["negative_count"] == 1
     assert filtered[retrain_cli.FAST_TARGET_LABEL_COLUMN].tolist() == [1, 0, 1]

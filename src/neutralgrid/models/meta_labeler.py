@@ -278,6 +278,9 @@ ACTIVE_META_TARGET_MAX_HOLDING_BARS_COLUMN = "max_holding_bars"
 ACTIVE_META_TARGET_MAX_HOLDING_BARS = float(BOT_HORIZON_HOURS * 60.0)
 ACTIVE_META_TARGET_DURATION_MAX_HOURS = float(BOT_HORIZON_HOURS)
 ACTIVE_META_TARGET_PNL_THRESHOLD_PCT = 3.0
+# The contract id keeps "realized" for backward compatibility. The label
+# basis is terminal net PnL at the 6h horizon (mark-to-market), not closed-only
+# realized PnL; meta_target_contract_metadata() declares that basis explicitly.
 ACTIVE_META_TARGET_CONTRACT = "fast_winner_realized_3pct_le_6h"
 FINAL_NET_PNL_TARGET_CONTRACT = "final_net_pnl_ge_3pct_v1"
 FINAL_NET_PNL_TARGET_LABEL_COLUMN = "final_net_pnl_target"
@@ -311,7 +314,7 @@ def meta_target_contract_metadata(contract: str) -> Dict[str, Any]:
         "duration_column": ACTIVE_META_TARGET_HOLDING_COLUMN,
         "duration_hours_max": ACTIVE_META_TARGET_DURATION_MAX_HOURS,
         "pnl_threshold_pct": ACTIVE_META_TARGET_PNL_THRESHOLD_PCT,
-        "label_basis": "realized_net_pnl_under_holding_limit",
+        "label_basis": "terminal_net_pnl_under_holding_limit",
         "holding_limit_bars": ACTIVE_META_TARGET_MAX_HOLDING_BARS,
         # AFML measurement precedence: the observed interval (engine
         # duration_hours) is the holding evidence; the inventory-age cap is

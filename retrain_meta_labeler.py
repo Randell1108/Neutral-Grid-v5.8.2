@@ -1220,7 +1220,7 @@ def _compute_realized_fast_target_population(
         "excluded_rows_holding_gt_limit_count": 0,
         "builder_y_compared_count": 0,
         "builder_y_mismatch_count": None,
-        "label_basis": "realized_net_pnl_under_holding_limit",
+        "label_basis": "terminal_net_pnl_under_holding_limit",
         "excluded_unresolved_live_count": 0,
         "terminal_evidence_positive_count": 0,
     }
@@ -1266,7 +1266,7 @@ def _compute_realized_fast_target_population(
         negative_mask = labelable_mask & fast_target.eq(0)
         summary["excluded_unresolved_live_count"] = int((~live_known).sum())
         summary["terminal_evidence_positive_count"] = int(
-            (live_evidence["basis"] == "realized_net_pnl_within_holding_limit").sum()
+            (live_evidence["basis"] == "terminal_net_pnl_within_holding_limit").sum()
         )
         summary["eligible_rows"] = int(labelable_mask.sum())
         summary["positive_count"] = int(positive_mask.sum())

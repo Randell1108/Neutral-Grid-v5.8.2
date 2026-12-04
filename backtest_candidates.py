@@ -86,6 +86,15 @@ def parse_args() -> argparse.Namespace:
         ),
     )
     parser.add_argument(
+        "--allow-invalid-grid",
+        action="store_true",
+        default=False,
+        help=(
+            "Include candidates whose grid_is_valid is false but whose grid "
+            "parameters are present (training-data generation only)."
+        ),
+    )
+    parser.add_argument(
         "--max-candidates", type=int, default=250,
         help="Max candidates to backtest per run (default: 250)",
     )
@@ -466,6 +475,7 @@ async def main() -> None:
         linkage_path=linkage_path,
         min_score=args.min_score,
         bypass_only=args.bypass_only,
+        allow_invalid_grid=args.allow_invalid_grid,
     )
     scanner_filtered_count = len(candidates)
     candidates = candidates.copy()

@@ -433,6 +433,7 @@ def filter_backtest_candidates(
     linkage_path: Path,
     min_score: float = 45.0,
     bypass_only: bool = False,
+    allow_invalid_grid: bool = False,
 ) -> pd.DataFrame:
     """Filter scanner DataFrame to candidates eligible for backtesting.
 
@@ -504,13 +505,14 @@ def filter_backtest_candidates(
                 _BYPASS_MIN_SURVIVAL_PROB,
                 len(df_f),
             )
-        elif not bootstrap:
+        elif not bootstrap and not allow_invalid_grid:
             df_f = cast(pd.DataFrame, df_f.loc[grid_valid == True].copy())  # noqa: E712
             logger.info("After grid_is_valid: %d", len(df_f))
         else:
             logger.info(
-                "Bootstrap: skipping grid_is_valid filter (%d candidates retained)",
-                len(df_f),
+                "Skipping grid_is_valid filter (%d candidates retained; "
+                "bootstrap=%s, allow_invalid_grid=%s)",
+                len(df_f), bootstrap, allow_invalid_grid,
             )
     elif bypass_only:
         logger.info("Bypass-only requested but grid_is_valid column missing; returning empty set")
@@ -1364,7 +1366,7 @@ def convert_to_training_row(
         _target_value: int | None = int(
             float(_pnl_value) >= ACTIVE_META_TARGET_PNL_THRESHOLD_PCT
         )
-        _target_reason = "realized_net_pnl_within_holding_limit"
+        _target_reason = "terminal_net_pnl_within_holding_limit"
     else:
         _target_value = None
         if _pnl_value is None:

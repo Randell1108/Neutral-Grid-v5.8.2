@@ -185,9 +185,9 @@ def test_active_contract_labels_realized_pnl_under_six_hours():
     )
     assert selected[cli.FAST_TARGET_LABEL_COLUMN].tolist() == [0, 1]
     assert selected.iloc[1]['hlabel_detail_fastwin_evidence_basis'] == (
-        'realized_net_pnl_within_holding_limit'
+        'terminal_net_pnl_within_holding_limit'
     )
-    assert summary['label_basis'] == 'realized_net_pnl_under_holding_limit'
+    assert summary['label_basis'] == 'terminal_net_pnl_under_holding_limit'
 
 
 def test_active_contract_labels_completed_below_three_as_negative():
@@ -198,7 +198,7 @@ def test_active_contract_labels_completed_below_three_as_negative():
         pd.DataFrame([row]), pnl_col='net_pnl_pct'
     )
     assert result.iloc[0]['label'] == 0
-    assert result.iloc[0]['basis'] == 'realized_net_pnl_below_threshold'
+    assert result.iloc[0]['basis'] == 'terminal_net_pnl_below_threshold'
 
 
 def test_prepare_excludes_conflicting_candidate_outcomes_before_training():

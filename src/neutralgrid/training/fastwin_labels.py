@@ -263,12 +263,12 @@ def classify_live_realized_fastwin_evidence(
             result["reason"] = "outside_holding_limit"
         elif pnl >= ACTIVE_META_TARGET_PNL_THRESHOLD_PCT:
             result.update(
-                label=1, basis="realized_net_pnl_within_holding_limit",
+                label=1, basis="terminal_net_pnl_within_holding_limit",
                 reason="", upper_bound_hours=elapsed,
             )
         else:
             result.update(
-                label=0, basis="realized_net_pnl_below_threshold",
+                label=0, basis="terminal_net_pnl_below_threshold",
                 reason="", upper_bound_hours=elapsed,
             )
         records.append(result)
@@ -307,7 +307,7 @@ def admit_live_fastwin_rows(
                          terminal_evidence_positive_count=int(
                              evidence["basis"].isin([
                                  "terminal_net_pnl_within_horizon",
-                                 "realized_net_pnl_within_holding_limit",
+                                 "terminal_net_pnl_within_holding_limit",
                              ]).sum()
                          ),
                          verified_terminal_pnl_witness_positive_count=int((evidence["basis"] == "verified_terminal_pnl_witness").sum()),
