@@ -433,7 +433,6 @@ def filter_backtest_candidates(
     linkage_path: Path,
     min_score: float = 45.0,
     bypass_only: bool = False,
-    allow_invalid_grid: bool = False,
 ) -> pd.DataFrame:
     """Filter scanner DataFrame to candidates eligible for backtesting.
 
@@ -505,14 +504,13 @@ def filter_backtest_candidates(
                 _BYPASS_MIN_SURVIVAL_PROB,
                 len(df_f),
             )
-        elif not bootstrap and not allow_invalid_grid:
+        elif not bootstrap:
             df_f = cast(pd.DataFrame, df_f.loc[grid_valid == True].copy())  # noqa: E712
             logger.info("After grid_is_valid: %d", len(df_f))
         else:
             logger.info(
-                "Skipping grid_is_valid filter (%d candidates retained; "
-                "bootstrap=%s, allow_invalid_grid=%s)",
-                len(df_f), bootstrap, allow_invalid_grid,
+                "Bootstrap: skipping grid_is_valid filter (%d candidates retained)",
+                len(df_f),
             )
     elif bypass_only:
         logger.info("Bypass-only requested but grid_is_valid column missing; returning empty set")

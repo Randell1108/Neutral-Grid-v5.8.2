@@ -110,28 +110,6 @@ def test_standard_mode_keeps_only_grid_valid_rows() -> None:
     assert result["symbol"].tolist() == ["STDUSDT"]
 
 
-def test_allow_invalid_grid_keeps_grid_param_rows() -> None:
-    df = _make_candidates()
-
-    with patch(
-        "neutralgrid.backtest.candidate_pipeline._load_deployed_candidate_ids",
-        return_value=(set(), set()),
-    ), patch(
-        "neutralgrid.backtest.candidate_pipeline._meta_labeler_needs_bootstrap",
-        return_value=False,
-    ):
-        result = filter_backtest_candidates(
-            df,
-            linkage_path=Path("ignored.csv"),
-            min_score=45.0,
-            allow_invalid_grid=True,
-        )
-
-    symbols = set(result["symbol"])
-    assert {"STDUSDT", "BYPASSUSDT"}.issubset(symbols)
-    assert "NOPARAMSUSDT" not in symbols
-
-
 def test_standard_mode_keeps_discovery_grid_valid_rows_below_score() -> None:
     df = pd.DataFrame(
         [
