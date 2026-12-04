@@ -1507,6 +1507,8 @@ def prepare_fast_target_training_frame(
         else FAST_TARGET_LABEL_COLUMN
     )
     filtered_df[label_column] = cast(pd.Series, fast_target.loc[labelable_mask]).astype(int)
+    # The frame's y is the explicit contract label, never the builder's legacy y.
+    filtered_df["y_source"] = f"contract:{target_contract}"
     if "source" in filtered_df.columns:
         live_mask = cast(pd.Series, filtered_df["source"]).astype("string").str.strip().str.lower().eq("live").fillna(False)
         if bool(live_mask.any()):
