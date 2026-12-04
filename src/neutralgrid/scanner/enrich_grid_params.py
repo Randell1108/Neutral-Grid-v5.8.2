@@ -787,7 +787,8 @@ async def enrich_with_grid_params(
 
     # Step 2d: Tag below-threshold rows, excluding micro-osc bypass rows.
     # Withheld score authority means the score cannot terminate a candidate
-    # either: the tag exists to enforce the score gate, so it is disabled.
+    # either. Non-eligible rows are labelled by the predicates that excluded
+    # them, not by profile promotion.
     _bypass_col = df["micro_osc_bypass"].astype(bool)
     if _score_authority:
         below_threshold_mask = (
@@ -799,7 +800,7 @@ async def enrich_with_grid_params(
         df.loc[
             not_admitted & df["failure_stage"].isna(),
             ["rejection_reasons", "grid_reason"],
-        ] = "not_admitted:profile_score_authority_withheld"
+        ] = "not_admitted:range_and_micro_predicates_not_met"
     df.loc[below_threshold_mask, "below_threshold_tag"] = True
 
     def _enforce_threshold_gate(frame: pd.DataFrame) -> pd.DataFrame:
