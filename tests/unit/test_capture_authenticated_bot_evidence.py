@@ -167,10 +167,13 @@ def test_api_investigation_bounds_do_not_filter_stored_pnl_history(tmp_path, mon
     output.write_text("{}")
 
     def capture_path(paths, **kwargs):
+        assert kwargs.get("deadline_hours") == 6
+        assert kwargs.get("contract_version") == collector.CONTRACT_VERSION_V2
         indexed.extend(paths)
         return output
 
     def blocked_forecast(path, **kwargs):
+        assert kwargs.get("contract_version") == collector.CONTRACT_VERSION_V2
         raise ValueError("synthetic fixture has no forecast evidence")
 
     monkeypatch.setattr(collector, "capture_pnl_path", capture_path)
