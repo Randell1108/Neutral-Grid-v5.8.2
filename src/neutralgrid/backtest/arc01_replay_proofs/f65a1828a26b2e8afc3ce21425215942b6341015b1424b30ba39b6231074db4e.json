@@ -1,0 +1,18 @@
+{
+  "schema": "arc01_replay_compatibility_v1",
+  "entries": [
+    {
+      "compatibility_id": "arc01_receipt_v2_20261104_74_requests",
+      "decision_source_sha256": "c85cde5a9a3d07506a7dc24c957e37ba7a00684238da052d61875bd1a8c213fe",
+      "execution_source_sha256": "8e1cfa296b7b1b8b5fbda94263673fae1a1fb267ed64c9ef8f386d1868877f16",
+      "scope": {
+        "policy_version": "arc01_shadow_6h_tp10_sl10_v1",
+        "target_contract": "arc01_final_net_positive_6h_v1",
+        "request_schema_version": 2,
+        "execution_model": "regular_engine_1m_close_diagnostic_v1"
+      },
+      "evidence_file": "arc01_replay_equivalence_v1.json",
+      "equivalence_evidence_sha256": "27dba0bea8223f6b0dd4276a0c45b3ea57d77a45c5a26b96079afcdb290c076a"
+    }
+  ]
+}

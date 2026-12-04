@@ -1,0 +1,539 @@
+{
+  "schema": "arc01_replay_equivalence_v1",
+  "decision_source_sha256": "c85cde5a9a3d07506a7dc24c957e37ba7a00684238da052d61875bd1a8c213fe",
+  "execution_source_sha256": "8e1cfa296b7b1b8b5fbda94263673fae1a1fb267ed64c9ef8f386d1868877f16",
+  "excluded_result_fields": [
+    "replay_provenance"
+  ],
+  "original_component_sha256": {
+    "backtest.backtest_realistic": "2eb89fcc34dedd43e9da12a471074275e459ea23d3a7775cd70f97c940511cce",
+    "backtest.btk_unified_runner": "e7e8fc049709754bd94cf5e554434e57263798cc162708a507dcd3718aa2091d",
+    "backtest.btk_label_contract": "c67a90c5d9829d537ca0580a57659e05aa9051676ac1945703d0e6c188dad21e",
+    "neutralgrid.grid.formulas": "9bbec41c833b8ff3b4524c789a0e3de29d962e03022d6a79f7ffbeeb014aeb17",
+    "neutralgrid.backtest.arc01_contract": "10175c2474d641454187b2d06e21f3d83ef5f96c72e24e01ef676ad1add10fb1",
+    "neutralgrid.backtest.arc01_execution": "0b460e2a8a0ce51945ca9ca9ca10ef1687ac5322aa1fee6684e0ba4b78da53b1",
+    "neutralgrid.backtest.arc01_geometry": "eceae2a1f30b49231fc08e89c7e8b216d9001e804c42b974dfa531e7dd9a0ccb",
+    "neutralgrid.backtest.arc01_shadow": "4530646d1905c26db14e6636ec5afc628c7230d3da5656d9d97fe2c55742fa26"
+  },
+  "requests": [
+    {
+      "candidate_id": "CRVUSDT_20261102_015929_51debbce",
+      "request_sha256": "5d7564787a7481de58eca690486b26e0964b317f499b4f8402f55d43fe729285",
+      "market_data_sha256": "b53264055ce7145a20718dad17db9e5e7a4111abe4da2040168e650e053150f3",
+      "before_result_sha256": "55301ad3574f0744f306996855b8c0ca2affe52aff2eda1f28966674ab54005b",
+      "after_result_sha256": "55301ad3574f0744f306996855b8c0ca2affe52aff2eda1f28966674ab54005b"
+    },
+    {
+      "candidate_id": "UNIUSDT_20261102_015929_1ee185cf",
+      "request_sha256": "36f8a80bb9dae38fce6e0f1140c10fe1a95a4ec9c95c29f9ceb5e871090be549",
+      "market_data_sha256": "ab99d4cf66bb8254d8cfc096f3765ba21c39a040dcd2905c8cd94097459d3203",
+      "before_result_sha256": "577251915d8ae3860ab90c9640578a1449963ae2d946194b96b350f6bcbe2370",
+      "after_result_sha256": "577251915d8ae3860ab90c9640578a1449963ae2d946194b96b350f6bcbe2370"
+    },
+    {
+      "candidate_id": "DASHUSDT_20261102_015929_106c4983",
+      "request_sha256": "41bd3dcfa7eef8410f53e02d13d3e1ca4d4502e0891fa2fc9a18fd74a1c9dfaf",
+      "market_data_sha256": "bb6d59eb0830cc51302fa2b56c08f4b575d8b05141c5195a87a4971f567d6384",
+      "before_result_sha256": "958761eb7263fd06e6e29a1f9a9f46c7653d49ba832962b52ea2db2e8525df3a",
+      "after_result_sha256": "958761eb7263fd06e6e29a1f9a9f46c7653d49ba832962b52ea2db2e8525df3a"
+    },
+    {
+      "candidate_id": "JASMYUSDT_20261102_015929_65ada9a0",
+      "request_sha256": "3e3c4e0ae33881e887e0a970dc03e79f6525a05be462e39b1a8dc18c1e0a4252",
+      "market_data_sha256": "16765df5d6a4cc3cc2f347c38b8af21175d11cbd39d975ada0f6ddf2b416a826",
+      "before_result_sha256": "e74d3f5a994fd922e45ec412ac75a5bbdd789c5e282b8a65370733c85e4a0f92",
+      "after_result_sha256": "e74d3f5a994fd922e45ec412ac75a5bbdd789c5e282b8a65370733c85e4a0f92"
+    },
+    {
+      "candidate_id": "OPUSDT_20261102_015929_bce64d10",
+      "request_sha256": "505e06ebaf8cb0411a5cf14678dac46df617016fd04e1cfd35fbd7e1e3e3a89e",
+      "market_data_sha256": "aa6296e6cfdc7b7866ab21b0624e16637458a400c2c1c202a379f10607e1a6eb",
+      "before_result_sha256": "faef0805c9801174ebe966c71028d5f4f347c40e68678699d2b01d8e32333be1",
+      "after_result_sha256": "faef0805c9801174ebe966c71028d5f4f347c40e68678699d2b01d8e32333be1"
+    },
+    {
+      "candidate_id": "PYTHUSDT_20261102_015929_e234da2e",
+      "request_sha256": "158bd331f883e83f0ed5411bc75ba5aba9faa480929e4cffa7000f55dce7efe8",
+      "market_data_sha256": "61105ea8d019cb68ce81a04a73cb203b1b7b2616564288850ec5469a190bc4bc",
+      "before_result_sha256": "3d342a0033384ed8bda420d501fc246d06c5be6c21ff745d82cfda044d8b58d3",
+      "after_result_sha256": "3d342a0033384ed8bda420d501fc246d06c5be6c21ff745d82cfda044d8b58d3"
+    },
+    {
+      "candidate_id": "TAGUSDT_20261102_015929_76625869",
+      "request_sha256": "db0b17f6c19c9bcabc84c31a88ff0611fbf3a606321596fc2573d8e056ac4c6e",
+      "market_data_sha256": "d86fa8ad5923619a27248f7998414bd3d516bcff82fb7eee4d0243bfa9e7e7f5",
+      "before_result_sha256": "e45d0b53c30992e1e300efe7fcbb3ff8e1a199cca9fbed6d98e4bebf1e2f270f",
+      "after_result_sha256": "e45d0b53c30992e1e300efe7fcbb3ff8e1a199cca9fbed6d98e4bebf1e2f270f"
+    },
+    {
+      "candidate_id": "QNTUSDT_20261102_015929_66818cc6",
+      "request_sha256": "9502d0f056268942c0e01121da90c5e29da779b2008c83eb1655e694a87106d3",
+      "market_data_sha256": "58d493dacea728077f8fed1bee056856bc5be81e26f9b3f1b342e32f9face9cc",
+      "before_result_sha256": "4e7ebe99326997d81d07b5e5a6f0f3546dbaf4a8757d43730509854fedd231f4",
+      "after_result_sha256": "4e7ebe99326997d81d07b5e5a6f0f3546dbaf4a8757d43730509854fedd231f4"
+    },
+    {
+      "candidate_id": "LDOUSDT_20261102_015929_0093d511",
+      "request_sha256": "354a31c0eaa0888a03c5618cbce800304ea13c846fa491ae5ee88b70c999de3e",
+      "market_data_sha256": "4bc6ade7dec7e09d397916e3b5a9c3e096d6d215b66722c6ec770abb31c2ccc5",
+      "before_result_sha256": "6207c20c547d09262a373933bed5d4bd405a342a7801fbd6cb82be7c717ee562",
+      "after_result_sha256": "6207c20c547d09262a373933bed5d4bd405a342a7801fbd6cb82be7c717ee562"
+    },
+    {
+      "candidate_id": "LAUSDT_20261102_015929_fe651a3a",
+      "request_sha256": "cdb5af09e358f384d96512762f17c1dacfd4f8f06215c66e451635f032b41d43",
+      "market_data_sha256": "e8bd4e007ea4ac691cccf031598e26be5c71731479ad44edf6ce255b1c39ec88",
+      "before_result_sha256": "1aa59794aeeecd8b205f6487b75ec900e7e8959504db48900cbc3e0981cd8941",
+      "after_result_sha256": "1aa59794aeeecd8b205f6487b75ec900e7e8959504db48900cbc3e0981cd8941"
+    },
+    {
+      "candidate_id": "APTUSDT_20261102_015929_46826985",
+      "request_sha256": "cd2ecdab1685989a272905a032db6def81a268e81bc3546ad13c2f5d7b6bfc32",
+      "market_data_sha256": "342e2e2877880218e4efdd239c4b2aea04d730f437efdd526f5d6b722a548b28",
+      "before_result_sha256": "1b218112e58050ffe4bcdbe66aacbc69da7e768e2f73a86e9fe76b8a1b285024",
+      "after_result_sha256": "1b218112e58050ffe4bcdbe66aacbc69da7e768e2f73a86e9fe76b8a1b285024"
+    },
+    {
+      "candidate_id": "GRASSUSDT_20261102_015929_a298cdf4",
+      "request_sha256": "81feebfab2357a17977faf09dcd815a6e8db2641b4af883a257cf9d2cc8b2011",
+      "market_data_sha256": "6f66006484a2f51b7776717d5362ed660157b95bb54c134dec62d4e40c034baa",
+      "before_result_sha256": "c8eb9177d8b2588c20da39b525fba2b68347ee098a5fd5f48efd2c58079688b0",
+      "after_result_sha256": "c8eb9177d8b2588c20da39b525fba2b68347ee098a5fd5f48efd2c58079688b0"
+    },
+    {
+      "candidate_id": "FILUSDT_20261102_015929_0228010f",
+      "request_sha256": "ea05b870851870280f2f6e31669132cc8222978e22cf74e9b622abb398f58423",
+      "market_data_sha256": "b31ade1e50104c0b3d72601a5e7e58213b018661c52475df8c831865418c3260",
+      "before_result_sha256": "820068b98f9dc3d76df0b6452007353fb64cfa69f9bb710777ea9856031231ec",
+      "after_result_sha256": "820068b98f9dc3d76df0b6452007353fb64cfa69f9bb710777ea9856031231ec"
+    },
+    {
+      "candidate_id": "ZKUSDT_20261102_015929_56f41934",
+      "request_sha256": "fdf25848a8b0bd5d8919b63297f97023dd6b1bd33ab728d2e0b7883f4f6f62a8",
+      "market_data_sha256": "74e3be215d911d272c9f2bbc1788303c4cddb0a1061608b310826e8a1bd80a2c",
+      "before_result_sha256": "13d39083e693ba42e01b8b3242b89efb3eef15bfe4bbeaf0ca89d5805694751a",
+      "after_result_sha256": "13d39083e693ba42e01b8b3242b89efb3eef15bfe4bbeaf0ca89d5805694751a"
+    },
+    {
+      "candidate_id": "MELANIAUSDT_20261102_015929_961eaeb3",
+      "request_sha256": "fb1525342171b561dd2a3f099fd358b9decff7549a70e7f22744661415cb18c5",
+      "market_data_sha256": "aa09e9354c683f5b589133f8e9dd1efcd61107f3cd706cafe0e95e61884c4485",
+      "before_result_sha256": "a08cf45139d4bf14049812d1a9229cfd43b459099a1508ddc45439c9f08fab87",
+      "after_result_sha256": "a08cf45139d4bf14049812d1a9229cfd43b459099a1508ddc45439c9f08fab87"
+    },
+    {
+      "candidate_id": "BIGTIMEUSDT_20261102_015929_160bb1fa",
+      "request_sha256": "5d60e0a8f6ab8cdfd1cb7d3be33d91668d521a27c445338ae5344cb723a3cece",
+      "market_data_sha256": "99339ea0ff3670369ca2dfafc99357beaa72e335fb891eb8a2de3d71a80a8af3",
+      "before_result_sha256": "496f8801354ddab84d7f7ed0ff0ec6e6fad7a6823dc3a40b6e64ca1b2e4195cb",
+      "after_result_sha256": "496f8801354ddab84d7f7ed0ff0ec6e6fad7a6823dc3a40b6e64ca1b2e4195cb"
+    },
+    {
+      "candidate_id": "\u9f99\u867eUSDT_20261102_015929_78c03b72",
+      "request_sha256": "a090d1630f5e82e8d80513cf1c81d17dade2cef4245d32be85e300d0f778d64e",
+      "market_data_sha256": "d207fff674faadad0b9b4e191972a474a4cee0bcb514e24773919ec85863ffdd",
+      "before_result_sha256": "2aac21a74eacc5e0ebf343795a6cd78bc6fac686913aef98a44975329fe3f24d",
+      "after_result_sha256": "2aac21a74eacc5e0ebf343795a6cd78bc6fac686913aef98a44975329fe3f24d"
+    },
+    {
+      "candidate_id": "LABUSDT_20261102_015929_9dde1530",
+      "request_sha256": "d7654bcf5d4ccf46928576dc598b4b68aef1698dc294b99c5592ccc55617fd0a",
+      "market_data_sha256": "0be31e63388523b93663fed7080ccd8fa05a72a5d10a5e51567771eaa3047efa",
+      "before_result_sha256": "ee93c24b01e4cdf73a3fd2486279b6a9d12e3962aa016f3f76f6444aa89116a2",
+      "after_result_sha256": "ee93c24b01e4cdf73a3fd2486279b6a9d12e3962aa016f3f76f6444aa89116a2"
+    },
+    {
+      "candidate_id": "ENSUSDT_20261102_015929_5fd450ea",
+      "request_sha256": "53b74d4d0400ab790309fc16ff7f4f89bd7c1e638b238adad0c73a87e180d981",
+      "market_data_sha256": "954c58d3a68e39dd2a64adb86953d9e21e5f6e2de726049761561a2d8a098e72",
+      "before_result_sha256": "c65f3349efd14bb185ceb0c438615439a5a682cf1aac445cb5402a6557cbc45b",
+      "after_result_sha256": "c65f3349efd14bb185ceb0c438615439a5a682cf1aac445cb5402a6557cbc45b"
+    },
+    {
+      "candidate_id": "TRBUSDT_20261102_015929_056bf6b7",
+      "request_sha256": "f8466f9d263353b3dba01c3fb0b8d9bd0159c9d78fde408fa8f17c9affa6a5db",
+      "market_data_sha256": "485aba0f5da31ffae52f6a797d60f4dd6f6816768674f44dc9ce7b19304418de",
+      "before_result_sha256": "c80953932ac946f4c95f6f5edb4f25ca5e3f6b8ca693d7f2c05e2ddbe51289a2",
+      "after_result_sha256": "c80953932ac946f4c95f6f5edb4f25ca5e3f6b8ca693d7f2c05e2ddbe51289a2"
+    },
+    {
+      "candidate_id": "PHAUSDT_20261102_015929_80fbb901",
+      "request_sha256": "7968eb99740c12e92c188af038e2beb6aaeb08697da2760278bcd1f413f0b612",
+      "market_data_sha256": "6457c140a202c9ac4e7a94d4e01eafaecf0b988b47e49480cbc2f6fd667ec683",
+      "before_result_sha256": "23da39b3af8a3e479db5b2fedc9b2504b7b9b7163dc045ed07a2f7f3bdf15851",
+      "after_result_sha256": "23da39b3af8a3e479db5b2fedc9b2504b7b9b7163dc045ed07a2f7f3bdf15851"
+    },
+    {
+      "candidate_id": "MEGAUSDT_20261102_015929_f991137f",
+      "request_sha256": "c64a54927ff2d1322c1fbf2b7aea35496b0c353fee6ae3a3da1c48c1a3a7ce70",
+      "market_data_sha256": "9a65060487a28b0842d6f20933b4a07860693993a3c65fbe8ed65c5fb27494f9",
+      "before_result_sha256": "65a078163dc1f6f7a48e3fc5bb18fa61750a91f634a155a0ed47de393f92b051",
+      "after_result_sha256": "65a078163dc1f6f7a48e3fc5bb18fa61750a91f634a155a0ed47de393f92b051"
+    },
+    {
+      "candidate_id": "USUSDT_20261102_015929_0090d334",
+      "request_sha256": "96f6ec9c7e3bf419114216db58fdc27cea6c9a110a23ea8e0878eee02c324356",
+      "market_data_sha256": "ba2de8a78f25e440c4612db6deb594e854a23381d9ecc03835264b50a594e665",
+      "before_result_sha256": "5c36e607fe1711e6c3217cc74edbfede321d559c347bf2ddb5b09bbfe9d6ae45",
+      "after_result_sha256": "5c36e607fe1711e6c3217cc74edbfede321d559c347bf2ddb5b09bbfe9d6ae45"
+    },
+    {
+      "candidate_id": "ORDERUSDT_20261102_015929_0d6bdde5",
+      "request_sha256": "c177d68c9fbd4117c653ea9427de8b61f92f742521f63f46e2862cde96904b0b",
+      "market_data_sha256": "ec9e3dd4e116918d0e97c5e749f8777d431122001fcc87ee9cbbab1c3df48679",
+      "before_result_sha256": "4d57168326de6d11d39a5eb9218fc11f7309bb9e44d6f7b3d98cb063029b5d11",
+      "after_result_sha256": "4d57168326de6d11d39a5eb9218fc11f7309bb9e44d6f7b3d98cb063029b5d11"
+    },
+    {
+      "candidate_id": "WALUSDT_20261102_015929_2eb73bd0",
+      "request_sha256": "9ddd45848096951851cfcacb5b80e7c73446e52f6b231fd6e3780f6841c5ac60",
+      "market_data_sha256": "53268e6e529bd7b6702db74763258ed79c2a4f5e137d2e4b76c314b635569d18",
+      "before_result_sha256": "21db447f16fa61b7246484db22c03c77923ee0a1f0f22c8e91024a3d7a9c0353",
+      "after_result_sha256": "21db447f16fa61b7246484db22c03c77923ee0a1f0f22c8e91024a3d7a9c0353"
+    },
+    {
+      "candidate_id": "IOTXUSDT_20261102_015929_b978041d",
+      "request_sha256": "2f3d3312bc0b98e0806758c87db1debe5ada80103e4b5b92568077d75b41451e",
+      "market_data_sha256": "5691b51e816f5f49ff28419c14b4f5111bb5fbc4dd99eeb9b66eeedbaed3fec7",
+      "before_result_sha256": "98835f4de732adc69bea3e70b67f4d682998221cc7133738cab43d2b32027172",
+      "after_result_sha256": "98835f4de732adc69bea3e70b67f4d682998221cc7133738cab43d2b32027172"
+    },
+    {
+      "candidate_id": "TAUSDT_20261102_015929_f72db39b",
+      "request_sha256": "1a2507b6a87dd8df0dcb7f5f299a273be0849c7aed62c479fd0861df140788d2",
+      "market_data_sha256": "b6a1e997ffe9c3aee472fda4ad1091d02f8d1018dcb9eb80acecef9085cf973a",
+      "before_result_sha256": "f7dd7fe48fc7089a31572b63015a309b159bee9326b5528875f1921abbbf610b",
+      "after_result_sha256": "f7dd7fe48fc7089a31572b63015a309b159bee9326b5528875f1921abbbf610b"
+    },
+    {
+      "candidate_id": "FORMUSDT_20261102_015929_c409f4cd",
+      "request_sha256": "f0a870c0da53af53360e02edabca30b30ab6f0a67b3742fe8b6a8c4f86d72a65",
+      "market_data_sha256": "3a155c508229d745556da6b91a4a08c77244725c10bc9f682ea8b95373262516",
+      "before_result_sha256": "2c20a03797e614af73f36f9fbb493063dfd3da41e5692aa370801032e29e53c6",
+      "after_result_sha256": "2c20a03797e614af73f36f9fbb493063dfd3da41e5692aa370801032e29e53c6"
+    },
+    {
+      "candidate_id": "BIOUSDT_20261102_015929_1c443f17",
+      "request_sha256": "0980f34f9a7815d60198ff62f6a7f2d5d428514653237ea534fb4b3d3d0ddbf1",
+      "market_data_sha256": "23fd6a1820cad1f20371983339b664973e013709d8505ee31df14b8bbb5488c0",
+      "before_result_sha256": "f68214559635868dd290637e22b3041d64acc1bb2c58fef5aec2e93df90e6e1c",
+      "after_result_sha256": "f68214559635868dd290637e22b3041d64acc1bb2c58fef5aec2e93df90e6e1c"
+    },
+    {
+      "candidate_id": "PENDLEUSDT_20261102_015929_dee9bd9d",
+      "request_sha256": "132ea3af456186b3152d7090136572bc95c0d69c19be564323506c56c0a93c0c",
+      "market_data_sha256": "932f5a507edbcce465da48e3dd8dd44a020f7e072ae89863d6023311942aa02b",
+      "before_result_sha256": "ee512303c47da456a00e3835c5533610ac9f783bd9d186f6d52d328e953b917d",
+      "after_result_sha256": "ee512303c47da456a00e3835c5533610ac9f783bd9d186f6d52d328e953b917d"
+    },
+    {
+      "candidate_id": "BEAMXUSDT_20261102_015929_339bb3a7",
+      "request_sha256": "ee75452d4ef0fb9361ec06b9f5992100404f9f15702ac4f244ff98003c9523a4",
+      "market_data_sha256": "427a1d534b6fb095ffd5f62905a7787420d2c57eec298088d69a317c451430c2",
+      "before_result_sha256": "7d4b4110b173d92d5ac647fdef9aae01b034c6e3c22bc4e7e73500d51df5dc76",
+      "after_result_sha256": "7d4b4110b173d92d5ac647fdef9aae01b034c6e3c22bc4e7e73500d51df5dc76"
+    },
+    {
+      "candidate_id": "SLXUSDT_20261102_015929_abe738cd",
+      "request_sha256": "e038630c574bc8736878e2d1f22a4a650ced5788a44c713481480dfabea1967b",
+      "market_data_sha256": "7c2623a6527629694f20b6ace8454899de0b49c389b30c5a4b1eb639f3e320bf",
+      "before_result_sha256": "16c7513b4370437f34f38fcd73a06d91a4d4dcca2ee9c754f1e8698938e66975",
+      "after_result_sha256": "16c7513b4370437f34f38fcd73a06d91a4d4dcca2ee9c754f1e8698938e66975"
+    },
+    {
+      "candidate_id": "LITUSDT_20261102_015929_f57af0bb",
+      "request_sha256": "6af3f00f93b38ba0bbf77ada30648138df9ea1bd8e5bdb715b348c79bd453850",
+      "market_data_sha256": "8acd5b060177b43d70495d8cf9e5deb6857aa826244415afc9df3bd8f9b77b3d",
+      "before_result_sha256": "c351848c8f6c46fcd52ff734ace6ed1fae0d6afd72d316a1b06b79379354e327",
+      "after_result_sha256": "c351848c8f6c46fcd52ff734ace6ed1fae0d6afd72d316a1b06b79379354e327"
+    },
+    {
+      "candidate_id": "1INCHUSDT_20261102_015929_f4623a09",
+      "request_sha256": "675ac5340d6f3223994b73a37c7433afb367d15aefd6301891748354e1d0f239",
+      "market_data_sha256": "01a409966da5f452714b537bf98b4f7b32440ba817e769cdc20b5e2bfea332cd",
+      "before_result_sha256": "963b655dfd980464918a65f93ef0c41f501df3a27014cf58bf80fc593062f727",
+      "after_result_sha256": "963b655dfd980464918a65f93ef0c41f501df3a27014cf58bf80fc593062f727"
+    },
+    {
+      "candidate_id": "HUMAUSDT_20261102_015929_bc650a34",
+      "request_sha256": "f9bc0f8579d77943db19ef041057e1a2e88ed2271b0672605cf2dddf66f0f226",
+      "market_data_sha256": "cffbbcc5a3b50ea7c5bda0cd962efa1daa33332bb5baa11951a00afbb8d95b8a",
+      "before_result_sha256": "0fe173be01058d665a372ce91ff6ba2ee1e294021a403d764e84f3fc687daa38",
+      "after_result_sha256": "0fe173be01058d665a372ce91ff6ba2ee1e294021a403d764e84f3fc687daa38"
+    },
+    {
+      "candidate_id": "SEIUSDT_20261102_015929_6579ca27",
+      "request_sha256": "0e4ce850310f578150459cdcec7fc04ba2086aaae44de32750f99b373218eff3",
+      "market_data_sha256": "039a9760cad3962d4958eec68089851c799d2921f92652ebec5ce5bcaf91240a",
+      "before_result_sha256": "ff8db8e1f3a00dfa314a5e6e51b0ffc92424591087fd1fab55111a9aab90c9b0",
+      "after_result_sha256": "ff8db8e1f3a00dfa314a5e6e51b0ffc92424591087fd1fab55111a9aab90c9b0"
+    },
+    {
+      "candidate_id": "BLURUSDT_20261102_015929_06792563",
+      "request_sha256": "c7392507906a697b67e77cf3c1214cfeabd8c311bbe1d0fe42e67682b490b194",
+      "market_data_sha256": "d8f46f86d4214faf8a41dbf9203a5148e37858e16ed26f06c5ea91b704415724",
+      "before_result_sha256": "90175cdbe1cd2f248362c8b84a0949fac381a43c6fbe4472bdf0403c23b47fff",
+      "after_result_sha256": "90175cdbe1cd2f248362c8b84a0949fac381a43c6fbe4472bdf0403c23b47fff"
+    },
+    {
+      "candidate_id": "SPXUSDT_20261102_015929_4984765c",
+      "request_sha256": "fb81e36a5472c8e135680e526d3aec275307375e4f8ed2085e29c131e380c917",
+      "market_data_sha256": "1ca32116bac57a4d625bcc7e36688ef4da5e353afb92c9fee343c8e8d196f7d9",
+      "before_result_sha256": "272e4dcd864ec36dcf6524099432b0eb95a590ffd11ec6e8b2503a205d0a7f4d",
+      "after_result_sha256": "272e4dcd864ec36dcf6524099432b0eb95a590ffd11ec6e8b2503a205d0a7f4d"
+    },
+    {
+      "candidate_id": "ZROUSDT_20261102_015929_10ef35e2",
+      "request_sha256": "138565708c1427a214f6158df0444131573d0f7246092cd478f627dba142f841",
+      "market_data_sha256": "77a69a53ea5007b8db1238cca009ee6038fe00fb4645b986a34ded55172c015f",
+      "before_result_sha256": "2b53832f6d07b06c6e867477ab09f58f215d56475b36f377a136c477e894e42f",
+      "after_result_sha256": "2b53832f6d07b06c6e867477ab09f58f215d56475b36f377a136c477e894e42f"
+    },
+    {
+      "candidate_id": "GWEIUSDT_20261102_015929_05516042",
+      "request_sha256": "e0429d1af76cd88fdb52fb5e2c410f82babd6d4f3ff301f9d40a47d85ba8b3c7",
+      "market_data_sha256": "20d13b29ddaddf8f5e44ba0cca03e92b8fa796bc723402aab570653f49bfa23b",
+      "before_result_sha256": "1088565ad1b64ce0fee356f3b296b149584c564957fe5d723bf4a7aabc2f3e80",
+      "after_result_sha256": "1088565ad1b64ce0fee356f3b296b149584c564957fe5d723bf4a7aabc2f3e80"
+    },
+    {
+      "candidate_id": "GUSDT_20261102_015929_053834db",
+      "request_sha256": "f8421f33d4aca27432faa02d6e516a3f70a1e9239d8c4bd8d04e1b5c6bd18c86",
+      "market_data_sha256": "768aaff08ade8f3aa7f511446b5328880b3e8fa7dd9fe129387da63a315ce345",
+      "before_result_sha256": "ae421299a7fc9117ef9e947026bd80a0aa8909f5c992ee1c11958ebab4dcee7c",
+      "after_result_sha256": "ae421299a7fc9117ef9e947026bd80a0aa8909f5c992ee1c11958ebab4dcee7c"
+    },
+    {
+      "candidate_id": "BTWUSDT_20261102_015929_e5c70f24",
+      "request_sha256": "2ce99d07542aa840164cc3a9ac7a76463c5d3311248a303dfb05f8fcc4e909b0",
+      "market_data_sha256": "dc41ec02d50348956451651cc7e9bef44b6216be3508b0457fc11cddfc15ed3f",
+      "before_result_sha256": "9f3eca1a0047c109f5831bf3932a72266a8bedcb2c16eb8a79d1e5afb0a735ec",
+      "after_result_sha256": "9f3eca1a0047c109f5831bf3932a72266a8bedcb2c16eb8a79d1e5afb0a735ec"
+    },
+    {
+      "candidate_id": "ZKPUSDT_20261102_015929_c1038336",
+      "request_sha256": "97d58dced8bf4705683fb6ac8e2603cc52ffacf1e70dda831075a5b5f6eb196c",
+      "market_data_sha256": "483a08f2a280bf4ffc5428a24a17f8a4a2990654478704c95d996638198e050a",
+      "before_result_sha256": "c688af19ff450f9b06dc7cfb65dbc06d00c8e08c7036ddbb92b7331103ffc586",
+      "after_result_sha256": "c688af19ff450f9b06dc7cfb65dbc06d00c8e08c7036ddbb92b7331103ffc586"
+    },
+    {
+      "candidate_id": "SOLVUSDT_20261102_015929_b74dc141",
+      "request_sha256": "28339b44a71c4d86b8edf2e58ef0cb5ac883559bd50337e62e281b9d0422f85c",
+      "market_data_sha256": "c2eab3e6e58b15a54a16081c5f92165f40798bea99cb7a25386a2036ae1583a0",
+      "before_result_sha256": "df90ed14049aa4620704722be5caaa8235483790a0f058f1f06622f158c70ab4",
+      "after_result_sha256": "df90ed14049aa4620704722be5caaa8235483790a0f058f1f06622f158c70ab4"
+    },
+    {
+      "candidate_id": "TRIAUSDT_20261102_015929_645b02d2",
+      "request_sha256": "70205cb83b82245c8a47e7e10764e74169320ede5a5242f17c7d95804237c92d",
+      "market_data_sha256": "523b5a222d06fb9537253b9e936d9b389785275bfdbf3e9eec47e3e71522d2c3",
+      "before_result_sha256": "e650c50c2b4951ccb88f5c0e8370bdefef98235a930bb4e9213d9da931bf5a85",
+      "after_result_sha256": "e650c50c2b4951ccb88f5c0e8370bdefef98235a930bb4e9213d9da931bf5a85"
+    },
+    {
+      "candidate_id": "AAVEUSDT_20261102_015929_13cc38bf",
+      "request_sha256": "6e30b04340166583a702b46bbcea5238979a9523049bc0ba6f744fa528fa2ce4",
+      "market_data_sha256": "4b544bfcd4c3ac848583b9b9821d6a1ac1421614b20c616a0898771dc04f2a9e",
+      "before_result_sha256": "04615f8daee05c0e42830115e0145b67284fec66a8de2a3a168bd04e5f04aa83",
+      "after_result_sha256": "04615f8daee05c0e42830115e0145b67284fec66a8de2a3a168bd04e5f04aa83"
+    },
+    {
+      "candidate_id": "BEATUSDT_20261102_015929_9ad35345",
+      "request_sha256": "c1686be760ca906c8ab0f0174832568d7707a0b4724ef0e7efa640d416fd857b",
+      "market_data_sha256": "174329529ed9a2352678819b2e8beb2d2b68bdb2138dae5c71c74bb21ac8fb2d",
+      "before_result_sha256": "1e3f944535cecb4f46d4d380e675eed2d9d3f18ff64949969f756cc07c7df9b6",
+      "after_result_sha256": "1e3f944535cecb4f46d4d380e675eed2d9d3f18ff64949969f756cc07c7df9b6"
+    },
+    {
+      "candidate_id": "AZTECUSDT_20261102_015929_8d129101",
+      "request_sha256": "e6473c7b78af3d96c78ba76ba39143eb9680d138b06b8fe3ee9b5db709979352",
+      "market_data_sha256": "d07f75afb41e66ea5b3e60acbf6e7cd48c59367a1ed52b158ee74bceb9991165",
+      "before_result_sha256": "ff63d2007ac34cb5ea4d81d337abc655897e03d98fe03e7e85627c6fe3b88b4a",
+      "after_result_sha256": "ff63d2007ac34cb5ea4d81d337abc655897e03d98fe03e7e85627c6fe3b88b4a"
+    },
+    {
+      "candidate_id": "AWEUSDT_20261102_015929_ee36146d",
+      "request_sha256": "445d1fd7aacfafc37dd094b6073e45107c5d2ab2fed9c0e60198668d6ffa4dc0",
+      "market_data_sha256": "90d9596d3875a524c2dd55be821b4be0a48676ebfb083acfd99b86edd3b6923c",
+      "before_result_sha256": "a855d51e27904c497a2065fdc59571128cb677b53e07a726dce60bc7bf730c98",
+      "after_result_sha256": "a855d51e27904c497a2065fdc59571128cb677b53e07a726dce60bc7bf730c98"
+    },
+    {
+      "candidate_id": "SUSDT_20261102_015929_4be6af38",
+      "request_sha256": "6139945ca075bcb2bdfebad3a0dabcdfdb915ecfea4745e23b00803192d73c20",
+      "market_data_sha256": "afa8a01924ad5fe7090a52232d17beff4ae1b895c176306187cb29065225358e",
+      "before_result_sha256": "6087ad4b3b622ddeb174647db93ca9587b8877047f02f92e3b9ddff2a3b05e14",
+      "after_result_sha256": "6087ad4b3b622ddeb174647db93ca9587b8877047f02f92e3b9ddff2a3b05e14"
+    },
+    {
+      "candidate_id": "WLDUSDT_20261102_015929_32c3ddc0",
+      "request_sha256": "6ea9e756a3480dcc29660e59f1e22dd9246e5e2b91a933b0fb01b1982d2cc476",
+      "market_data_sha256": "b2ef6809ecfdefd4fe0f18b4ff9f408293f071922168e1737c3d5a473f83dd7b",
+      "before_result_sha256": "165b4a691ae40985835ffa8a179c64ae3a96584fc272f21f67017958f51eafe1",
+      "after_result_sha256": "165b4a691ae40985835ffa8a179c64ae3a96584fc272f21f67017958f51eafe1"
+    },
+    {
+      "candidate_id": "ONEUSDT_20261102_015929_8c4f082a",
+      "request_sha256": "78355d1b37c0ebbfaab209c4987fe1995b5e949e1f1e92a2bdeecdcca93e4e6e",
+      "market_data_sha256": "3ff48947ef49ac8fead520440c03a257dacbd6c992b3d7f88b9948bbc6792b91",
+      "before_result_sha256": "b48902b012a8539ebd4de0c63046be55e167560c9ccf78959d030dd858ffafd0",
+      "after_result_sha256": "b48902b012a8539ebd4de0c63046be55e167560c9ccf78959d030dd858ffafd0"
+    },
+    {
+      "candidate_id": "ZENUSDT_20261102_015929_24ca7225",
+      "request_sha256": "174f8b0aa06db0396e2ed4cfd574bf53e95ba304f7b117c0d7ddea1933fba8da",
+      "market_data_sha256": "fcfc24e13933bf21766766839497638e50abf3ea94ab3cc75e9179fa7992d8e6",
+      "before_result_sha256": "20fa1c8caa2727c1eeedab488ed6227c4b86cc71cb16b494fed10d80dde6eb6a",
+      "after_result_sha256": "20fa1c8caa2727c1eeedab488ed6227c4b86cc71cb16b494fed10d80dde6eb6a"
+    },
+    {
+      "candidate_id": "CHIPUSDT_20261102_015929_d8d44567",
+      "request_sha256": "cff76edc6502fc64a64a6b51722f5a0bbf96f465e458f05414be76f77be773e3",
+      "market_data_sha256": "074df226cbeaaabef7d1a1f0b359a410748b87be90513d7b5a7a8cf42f8b36cc",
+      "before_result_sha256": "21265fe5805900a39f39f933f5f0b34a29b45ef98d9e68205303a2670b5d9d61",
+      "after_result_sha256": "21265fe5805900a39f39f933f5f0b34a29b45ef98d9e68205303a2670b5d9d61"
+    },
+    {
+      "candidate_id": "PEOPLEUSDT_20261102_015929_bd0fcbaa",
+      "request_sha256": "9d59f43d0b681ed01447360ca561c11403d281b9a6012ebf06b2417a3f1f4e5e",
+      "market_data_sha256": "4e7377ddcf9f75873cb3cfd764ab998916769b7d4ebfbbe7342c1ffa48b73ed4",
+      "before_result_sha256": "a4db791b0729776e6290de29bcb6778f733e2bc69d4f3f8471c78812ff08c68d",
+      "after_result_sha256": "a4db791b0729776e6290de29bcb6778f733e2bc69d4f3f8471c78812ff08c68d"
+    },
+    {
+      "candidate_id": "BILLUSDT_20261102_015929_bf175cc8",
+      "request_sha256": "6eae85ebbce8e32b9e7a07452078ea5948dedd75e8759b1a88809afbf4462083",
+      "market_data_sha256": "1331636fb8aff4f6611b04c81109b7531aeee6f80d00f4c87fb93d138d224e1d",
+      "before_result_sha256": "23e7e2f4a4904012b72053500942f10b5f07f249099ed71660beeac1d5e0f836",
+      "after_result_sha256": "23e7e2f4a4904012b72053500942f10b5f07f249099ed71660beeac1d5e0f836"
+    },
+    {
+      "candidate_id": "LINKUSDT_20261102_015929_6d562562",
+      "request_sha256": "d53cd41b3ba727d4dd92ce4b2777bdfad5efd3e7ddcdf392b80fee3e82d3695e",
+      "market_data_sha256": "4b80bae522224e9f87e520029b97b13eca35d2cc65be2c06bee7963d8c926e0b",
+      "before_result_sha256": "8a1aa5ebcde8ac18c007ffe60914711aa33e2ceddef1fc652e28fe53114b90d9",
+      "after_result_sha256": "8a1aa5ebcde8ac18c007ffe60914711aa33e2ceddef1fc652e28fe53114b90d9"
+    },
+    {
+      "candidate_id": "VVVUSDT_20261102_015929_df62fe0f",
+      "request_sha256": "0a6452e2ba2c5192cdf3b027f06117316c6cec7f1fd7fdc7385a3db27cbb5b12",
+      "market_data_sha256": "8d2f2e020420a00ed07c1f606d0fe2d15bbbe8ddc751dcbedfad2cbebb0b194c",
+      "before_result_sha256": "157fd624afc9d54315a5e3f824f9a0e3c74968c689b512786c5f50c0326492eb",
+      "after_result_sha256": "157fd624afc9d54315a5e3f824f9a0e3c74968c689b512786c5f50c0326492eb"
+    },
+    {
+      "candidate_id": "ARBUSDT_20261102_015929_167dd90e",
+      "request_sha256": "52ef05e00d2fcae387c6d66b6c4dc9b4a477e03027d21651c78385e6c0130a61",
+      "market_data_sha256": "389fcc459d4dc7fe47a85ab59215d63237cd5dd278a61c434a80ef341909514c",
+      "before_result_sha256": "aeddc06e64da14e768c91aeed77ea46abea873b816dfc642a993fc6e326f33ae",
+      "after_result_sha256": "aeddc06e64da14e768c91aeed77ea46abea873b816dfc642a993fc6e326f33ae"
+    },
+    {
+      "candidate_id": "WUSDT_20261102_015929_ebf598c3",
+      "request_sha256": "823359f5c1471f7e18e80dad40a56971bf5f08f815d606dd09cc4f03ecebd1e6",
+      "market_data_sha256": "1cd262e8500f8a7415d403a01bc63992de12c2d986c32ec9908ccdb50c0b622d",
+      "before_result_sha256": "31debf7630000fa327ccafd220d670840d0a9f52b6cd91c29359ad5fc19a9172",
+      "after_result_sha256": "31debf7630000fa327ccafd220d670840d0a9f52b6cd91c29359ad5fc19a9172"
+    },
+    {
+      "candidate_id": "HYPEUSDT_20261102_015929_cfd6032a",
+      "request_sha256": "af1b832067f9ecab0abdec1ec43a9cb7accba8bf1f2305593cd4f7ea09fcea35",
+      "market_data_sha256": "afa6a54decd6726948d773d2010996e932b14680c082c68692f128be6031fca8",
+      "before_result_sha256": "9ba7395bdb1ab44f045d6d27844ec2d428e1d8f171d38bd66c384420231fe747",
+      "after_result_sha256": "9ba7395bdb1ab44f045d6d27844ec2d428e1d8f171d38bd66c384420231fe747"
+    },
+    {
+      "candidate_id": "RUNEUSDT_20261102_015929_907e5f30",
+      "request_sha256": "fdde5d0bc08eff1f7acb75981d1ffc7b0427a1da63d8700cac1609a2e3c89bef",
+      "market_data_sha256": "c9fd0fbe93e8b0a08de2ba9b8e51361d7d6733210e513ac3d8d4c3157250df6e",
+      "before_result_sha256": "e2e587e718b9bd0f44a6234fa0deb3910c88bdff1315dc7ccc2e47183b6dbff1",
+      "after_result_sha256": "e2e587e718b9bd0f44a6234fa0deb3910c88bdff1315dc7ccc2e47183b6dbff1"
+    },
+    {
+      "candidate_id": "BASEDUSDT_20261102_015929_47369f82",
+      "request_sha256": "c1de801c3824c1a60989da69c75cfca8a0a4d5040894ae906f72f91d23b3f2a2",
+      "market_data_sha256": "9b18c587f3552620a751f6ae73d457fe2df0eee8915bf9f1d1ed7d2d88b6777f",
+      "before_result_sha256": "b68ffd5ce51e724604805f7f39856cce1f5f46f83de9fc72f7db1fe342671b5d",
+      "after_result_sha256": "b68ffd5ce51e724604805f7f39856cce1f5f46f83de9fc72f7db1fe342671b5d"
+    },
+    {
+      "candidate_id": "MAGICUSDT_20261102_015929_b532149a",
+      "request_sha256": "bf7c7ebec7a09172a5adc5d2baf832055f0360246a8ea0767c979ed8b57cfb5c",
+      "market_data_sha256": "b553b93f9215f76bb23b714a10fcf6087f52ecb22b01e742c9ae3a5b59e35eec",
+      "before_result_sha256": "6c2722c8ffcf536d89ffeb043b6cd0875690c45ca1d123b3c58e6c8be4da88e1",
+      "after_result_sha256": "6c2722c8ffcf536d89ffeb043b6cd0875690c45ca1d123b3c58e6c8be4da88e1"
+    },
+    {
+      "candidate_id": "PONSUSDT_20261102_015929_309a64f7",
+      "request_sha256": "91fec66bbacb0b4f07b926d1858a7ff017f1429946f78fad6916e86a6fe6d00a",
+      "market_data_sha256": "f94938da57a789422fefae254b2965220497dd6365b49e8e540bf5ed0aa38f8d",
+      "before_result_sha256": "9ff562bf5c50eba8c9b416e788547cac74c4a6f10da8fe3413244111881d655e",
+      "after_result_sha256": "9ff562bf5c50eba8c9b416e788547cac74c4a6f10da8fe3413244111881d655e"
+    },
+    {
+      "candidate_id": "TRUMPUSDT_20261102_015929_ea2d6f5f",
+      "request_sha256": "3de4095158160aa15b76a43c45ae2e4411d7d9779daae9312a78ac1a6a79b553",
+      "market_data_sha256": "faab69d2a646e8c912ddfc15aea698c7884dc17c09783059c48d059fc6f1ed98",
+      "before_result_sha256": "0f1e54812b444a594d700cb8e18503965cd3e8de3d35a469b94e02a32be87ae3",
+      "after_result_sha256": "0f1e54812b444a594d700cb8e18503965cd3e8de3d35a469b94e02a32be87ae3"
+    },
+    {
+      "candidate_id": "MARSCOINUSDT_20261102_015929_db056dba",
+      "request_sha256": "11ff6d65f836c2420cebb29c033d5effeb2e951ee7e17078d9f141cbc116c786",
+      "market_data_sha256": "5bf481c8a0914616a0b1ef4d7b0474093b7cdeb9fdcf2f3c45a54b874e364657",
+      "before_result_sha256": "0dac35e50b4fa3ce8d4d780890ad34c8013c616f4d882014ea0d8e3b2700758f",
+      "after_result_sha256": "0dac35e50b4fa3ce8d4d780890ad34c8013c616f4d882014ea0d8e3b2700758f"
+    },
+    {
+      "candidate_id": "HEMIUSDT_20261102_015929_ef853214",
+      "request_sha256": "5fe5861fb5e187e769bcb16705c454ff46991888ae47435dbcae85ed9d84ec33",
+      "market_data_sha256": "b80d9fb920c84942f88cf17749bbdc39cf616a2c49af37b6b0524a9243c605f4",
+      "before_result_sha256": "7ac2d6bed3c01a6b2bfb43a35b18a1cfc9c3a0eb750e7f845bb91cb63ab9c6bd",
+      "after_result_sha256": "7ac2d6bed3c01a6b2bfb43a35b18a1cfc9c3a0eb750e7f845bb91cb63ab9c6bd"
+    },
+    {
+      "candidate_id": "INJUSDT_20261102_015929_56b3ee57",
+      "request_sha256": "20f5e8da3913130cf3d375889f4a62b584017969a45dbba204591b9f183f08a1",
+      "market_data_sha256": "4b4264dcf51bc17f3e25e0e7a57e4335b9160b258e38dd37fe9dc08cd90ec456",
+      "before_result_sha256": "f20f129a6832df1e501fd71ddd9dbc530b24dff76ef282ff8a415c5d51b56533",
+      "after_result_sha256": "f20f129a6832df1e501fd71ddd9dbc530b24dff76ef282ff8a415c5d51b56533"
+    },
+    {
+      "candidate_id": "STARUSDT_20261102_015929_feb59187",
+      "request_sha256": "3f55c75a136977fe87ef7c29c75abb8694b1e6861c860f553fbc75af5d78d236",
+      "market_data_sha256": "368d09b309f4aa05bc183ed9401e27fe1acc67dffb7c7857dd690a21437a16a2",
+      "before_result_sha256": "10a733b96af7428c2a8f4195f4447a7575fa086358cff224f779e9a30f43adb3",
+      "after_result_sha256": "10a733b96af7428c2a8f4195f4447a7575fa086358cff224f779e9a30f43adb3"
+    },
+    {
+      "candidate_id": "FLOCKUSDT_20261102_015929_36a1fd58",
+      "request_sha256": "a0a570a545d1d6c8926fc2e84ec90178d064b24160c4807b9a571cd23e15a906",
+      "market_data_sha256": "2d3c86c73fa7303a9643f2fbb2504915c82e223825a681da9956e78ee1243b6d",
+      "before_result_sha256": "09d9a78e26f60d9fa6e28692e1108afcc800ccda90c51dc84aff0dadaa6c6090",
+      "after_result_sha256": "09d9a78e26f60d9fa6e28692e1108afcc800ccda90c51dc84aff0dadaa6c6090"
+    },
+    {
+      "candidate_id": "STXUSDT_20261102_015929_8d7f7450",
+      "request_sha256": "2c855eef5efb8deecc45696c8b5d223a389b8ca342a195d9902058ef8006dd13",
+      "market_data_sha256": "ed45cbdc2eb182c545161c4dba7e372920fa0976f48e1aed5182173c8152f294",
+      "before_result_sha256": "137823a67eac7f905a4f338ef8dafabb30b03466a88756ce392d232bf6022995",
+      "after_result_sha256": "137823a67eac7f905a4f338ef8dafabb30b03466a88756ce392d232bf6022995"
+    },
+    {
+      "candidate_id": "1000PEPEUSDT_20261102_015929_89fe2dda",
+      "request_sha256": "5eca89a4ad22cf6d90b08abd03f2c26a0c484e73e51f065027daf37c7681497f",
+      "market_data_sha256": "d47f9de9b95f6bec81a62ee6ade8534bcdef20cb57ab1965a02f358b874ff4bc",
+      "before_result_sha256": "f77912c77375059867cb65c2e8ac257606917b607919faa9bd8b22cc329d4c01",
+      "after_result_sha256": "f77912c77375059867cb65c2e8ac257606917b607919faa9bd8b22cc329d4c01"
+    },
+    {
+      "candidate_id": "ZECUSDT_20261102_015929_a0d85690",
+      "request_sha256": "2925ff1befe52c9dcb3062f201adb41c4ce3aab91781ec43a43c615dfe67bba3",
+      "market_data_sha256": "2d9ca6844df76d3e1890f79a3c8b5c7494cb9291604342e02266dfdf053bb33b",
+      "before_result_sha256": "c8d64252baa80cbd6b68d09d5bb35531c758d169a0fb2cdf69f188c0cc9d879f",
+      "after_result_sha256": "c8d64252baa80cbd6b68d09d5bb35531c758d169a0fb2cdf69f188c0cc9d879f"
+    }
+  ],
+  "scope_note": "Exactly these 74 immutable requests; no universal or transitive compatibility."
+}
